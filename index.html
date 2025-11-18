@@ -12,7 +12,7 @@
       rel="stylesheet"
     />
     <!-- fontawesome  -->
-    <link rel="stylesheet" href="./fontawesome/css/all.min.css" />
+    <link rel="stylesheet" href="./css/all.min.css" />
     <!-- bootstrap  -->
     <link rel="stylesheet" href="./css/bootstrap.min.css" />
     <!-- my css -->
@@ -21,7 +21,7 @@
   <body>
     <nav class="navbar navbar-expand-lg navbar-light bg-light">
       <div class="container">
-        <a class="navbar-brand fs-2 fw-bolder" href="#">Kerri</a>
+        <a class="navbar-brand fs-2 fw-bolder" href="#home">Kerri</a>
         <button
           class="navbar-toggler"
           type="button"
@@ -34,33 +34,118 @@
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 px-5">
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="#">Home</a>
+              <a class="nav-link active" aria-current="page" href="#home"
+                >Home</a
+              >
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#" data-bs-scrollspy-target="#about">About</a>
+              <a
+                class="nav-link"
+                href="#about"
+                data-bs-scrollspy-target="#about"
+                >About</a
+              >
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#" data-bs-scrollspy-target="#services">Services</a>
+              <a
+                class="nav-link"
+                href="#services"
+                data-bs-scrollspy-target="#services"
+                >Services</a
+              >
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#" data-bs-scrollspy-target="#client">Client</a>
+              <a
+                class="nav-link"
+                href="#client"
+                data-bs-scrollspy-target="#client"
+                >Client</a
+              >
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#" data-bs-scrollspy-target="#portfolio">Portfolio</a>
+              <a
+                class="nav-link"
+                href="#portfolio"
+                data-bs-scrollspy-target="#portfolio"
+                >Portfolio</a
+              >
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#" data-bs-scrollspy-target="#blog">Blog</a>
+              <a class="nav-link" href="#blog" data-bs-scrollspy-target="#blog"
+                >Blog</a
+              >
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#" data-bs-scrollspy-target="#contact">Contact</a>
+              <a
+                class="nav-link"
+                href="#contact"
+                data-bs-scrollspy-target="#contact"
+                >Contact</a
+              >
             </li>
           </ul>
         </div>
       </div>
     </nav>
+    <!-- start with the header  -->
+    <header
+      class="vh-100 d-flex justify-content-center align-content-center align-items-center flex-column text-center"
+      id="home"
+    >
+      <div class="header-caption">
+        <h3 class="h4 text-white mb-4">Welcome</h3>
+        <h1 class="text-white">
+          I'M <span id="element" class="fw-bold"></span>
+        </h1>
+        <p class="text-white-50 lh-lg mx-auto mt-4">
+          It is a long established fact that a reader will be of a page <br />
+          when established fact looking at its layout.
+        </p>
+        <a
+          href="#"
+          class="btn btn-outline-light text-uppercase border-2 rounded-pill py-3 px-4 mt-4 fw-bold"
+          >Download CV</a
+        >
+      </div>
+      <div
+        class="shape position-absolute border border-3 border-white rounded-pill"
+      ></div>
+    </header>
+    <!-- end with the header  -->
+    <!-- start with the settings icon  -->
+    <div
+      class="settings position-fixed top-position start-0 gear-bg p-3 rounded-end-2"
+    >
+      <i class="fa-solid fa-gear fa-spin text-white fs-5"></i>
+    </div>
+    <!-- end with the settings icon  -->
+    <!-- start with the home arrow button  -->
+    <a
+      href="#home"
+      class=" bg-pink position-fixed bottom-0 end-0 rounded m-3 p-2"
+      ><i class="fa-solid fa-angle-up text-white"></i
+    ></a>
+    <!-- end with the home arrow button  -->
+
+    <!-- Load library from the CDN -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <!-- Setup and start animation! -->
+    <script>
+      var typed = new Typed("#element", {
+        strings: [
+          "Programmer.",
+          "Designer.",
+          "Developer.",
+          "Ibrahim Elghandour.",
+        ],
+        typeSpeed: 50,
+        loop: true,
+        backSpeed: 50,
+      });
+    </script>
     <!-- bootstrap js -->
     <script src="./js/bootstrap.bundle.min.js"></script>
   </body>
