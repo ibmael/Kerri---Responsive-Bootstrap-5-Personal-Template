@@ -24,3 +24,16 @@ h6 {
 .section {
   padding: 5rem 0;
 }
+
+/* END GLOBAL VARIABLES */
+
+/* start with the navbar  */
+.navbar-light .navbar-nav .nav-link:hover{
+  color: var(--pink-color);
+}
+.navbar-light .navbar-nav .nav-link.active{
+  color: var(--pink-color);
+}
+.navbar-light .navbar-nav .nav-link{
+  color: #000;
+}
