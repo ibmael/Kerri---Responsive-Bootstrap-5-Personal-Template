@@ -12,6 +12,9 @@
 .bg-pink {
   background-color: var(--pink-color);
 }
+a{
+  color: inherit;
+}
 body {
   font-family: "Nunito", sans-serif;
 }
@@ -113,5 +116,28 @@ header{
   }
   100%{
     transform: translateY(0);
+  }
+}
+/* end with the header section  */
+
+/* start with the about section  */
+#about .social ul li{
+  height: 42px;
+  width: 42px;
+  text-align: center;
+  border: 2px solid rgb(212, 212, 212);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all .5s;
+  &:hover{
+    border-color: var(--pink-color);
+    i{
+      color: var(--pink-color);
+    }
+  }
+  i{
+    transition: all .5s;
   }
 }
