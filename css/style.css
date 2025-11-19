@@ -36,7 +36,9 @@ h6 {
 .top-position{
   top: 15%;
 }
-
+.bg-lightgray{
+  background-color: #f8f9fa;
+}
 /* END GLOBAL VARIABLES */
 
 /* start with the navbar  */
@@ -83,7 +85,7 @@ header{
   cursor: pointer;
   height: 48px;
   width: 27px; 
-  bottom: .625rem;
+  bottom: 2.1875rem;
   left: 50%;
   transform: translateX(-50%);
       position: relative;
@@ -141,3 +143,30 @@ header{
     transition: all .5s;
   }
 }
+/* end with the about section  */
+
+/* start with the service section  */
+#service .inner {
+  cursor: pointer;
+  h5{
+    position: relative;
+  }
+h5::after{
+  content: "";
+  position: absolute;
+  bottom: 0px;
+  left: 50%;
+  translate: -50%;
+  width: 50px;
+  height: 2px;
+  background-color: var(--pink-color);
+   transition: all .5s;
+}
+&:hover{
+  h5::after{
+    width: 90px;
+   
+  }
+}
+}
+/* end with the service section  */
